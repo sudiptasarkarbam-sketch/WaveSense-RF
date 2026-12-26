@@ -1,0 +1,1 @@
+# WaveSense ProGuard rules
